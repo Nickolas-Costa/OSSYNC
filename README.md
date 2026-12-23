@@ -69,6 +69,11 @@ Detalhes em [Privacidade](docs/PRIVACIDADE.md).
 - Link de WhatsApp pronto para cada OS com alteração.
 - Busca rápida por OS, CPF (com ou sem pontuação) ou parte do nome do cliente, com o histórico de cada item.
 - Laudos baixados e organizados, com busca, e abertos direto do relatório no app.
+- Laudo lido direto do PDF: parecer de garantia, motivo do laudo inválido e valores do terreno, já no relatório e na mensagem do WhatsApp.
+- Um clique para abrir a OS no SIOPI (já logado, parado na ficha) ou na Rauzee, e para copiar todos os dados da OS e mandar ao cliente ou ao responsável.
+- Memória das OSs em aberto: se uma OS some da lista da Rauzee numa sincronização, ela é consultada no SIOPI mesmo assim por alguns dias.
+- Histórico de execuções com situação (concluída, com pendências, falhou) e origem (manual, agendada, nova tentativa).
+- Opção de abrir o OSSYNC junto com o Windows.
 
 ## 📥 Download
 
